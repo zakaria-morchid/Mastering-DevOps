@@ -39,4 +39,19 @@ Correction : Ajoute les parties communes aux deux stratégies.
 | Rollback directement dans le coffre-fort de secrets | ❌                   | ✅                     |
 
 Les ❌ correspondent aux fonctionnalités non prévues dans la stratégie présentée. La sélection de la version cible est implicite dans la stratégie contrôlée.
+| Fonctionnalité globale     | Fonctionnalité détaillée                | Stratégie contrôlée | Stratégie automatisée |
+| -------------------------- | --------------------------------------- | ------------------- | --------------------- |
+| Émission et renouvellement | Provisionnement initial                 | Oui                 | Oui                   |
+|                            | Émission initiale du certificat         | Oui                 | Oui                   |
+|                            | Renouvellement automatique              | Oui                 | Oui                   |
+| Stockage                   | Centralisation des certificats          | Oui                 | Oui                   |
+|                            | Versionnement des certificats           | Oui                 | Oui                   |
+| Mise en service            | Activation contrôlée                    | Oui                 | Non                   |
+|                            | Activation automatique                  | Non                 | Oui                   |
+|                            | Sélection de la version cible           | Oui                 | Non                   |
+| Gestion des changements    | Création d'un changement DevOps         | Oui                 | Non                   |
+|                            | Envoi de notifications                  | Oui                 | Non                   |
+| Retour en arrière          | Possibilité de rollback                 | Oui                 | Oui                   |
+|                            | Rollback via un pipeline de déploiement | Oui                 | Non                   |
+|                            | Rollback directement dans Vault         | Non                 | Oui                   |
 
