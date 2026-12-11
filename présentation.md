@@ -13,3 +13,30 @@ Ce processus vise à :
 * Assurer la mise en service des nouveaux certificats au niveau des applications.
 
 * Prévoir un mécanisme de rollback en cas d'incident.
+
+
+Correction : Ajoute les parties communes aux deux stratégies.
+
+### Comparatif des stratégies de mise en service des certificats
+
+| Fonctionnalité                                      | Stratégie contrôlée | Stratégie automatisée |
+| --------------------------------------------------- | ------------------- | --------------------- |
+| Émission et renouvellement                          |                     |                       |
+| Provisionnement initial de la ressource Certificate | ✅                   | ✅                     |
+| Émission initiale du certificat                     | ✅                   | ✅                     |
+| Renouvellement automatique du certificat            | ✅                   | ✅                     |
+| Centralisation des certificats                      | ✅                   | ✅                     |
+| Versionnement des certificats                       | ✅                   | ✅                     |
+| Mise en service                                     |                     |                       |
+| Mise en service contrôlée                           | ✅                   | ❌                     |
+| Mise en service automatique                         | ❌                   | ✅                     |
+| Sélection de la version cible                       | ✅                   | ❌                     |
+| Création d'un changement DevOps                     | ✅                   | ❌                     |
+| Envoi de notifications via METIS                    | ✅                   | ❌                     |
+| Retour en arrière                                   |                     |                       |
+| Possibilité de rollback                             | ✅                   | ✅                     |
+| Rollback via un pipeline de déploiement             | ✅                   | ❌                     |
+| Rollback directement dans le coffre-fort de secrets | ❌                   | ✅                     |
+
+Les ❌ correspondent aux fonctionnalités non prévues dans la stratégie présentée. La sélection de la version cible est implicite dans la stratégie contrôlée.
+
